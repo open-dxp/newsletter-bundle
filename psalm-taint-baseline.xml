@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<files psalm-version="7.51.1">
+  <file src="src/Handler/Document/Newsletter/CheckRecipientSql/CheckRecipientSqlHandler.php">
+    <TaintedCallable>
+      <code><![CDATA[$listingClass]]></code>
+    </TaintedCallable>
+    <TaintedSql>
+      <code><![CDATA[implode(' AND ', $conditions)]]></code>
+    </TaintedSql>
+  </file>
+</files>
